@@ -1,0 +1,13 @@
+import random
+
+# Generate random numbers in a list
+random_numbers = [random.randint(1, 100) for i in range(10)]
+
+# Shuffle the list
+random.shuffle(random_numbers)
+
+# Sort the list in ascending order
+random_numbers.sort()
+
+# Print the final list
+print(random_numbers)
